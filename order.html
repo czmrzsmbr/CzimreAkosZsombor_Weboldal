@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antica Napoli - Rendelés</title>
+
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+NO:wght@100..400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">🍕 Antica Napoli</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Főoldal</a></li>
+                    <li><a href="menu.html">Étlap</a></li>
+                    <li><a href="order.html" class="active">Rendelés</a></li>
+                    <li><a href="calculator.html">Pizza Tervező</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="order-bg">
+        <div class="container">
+            
+            <div class="form-container">
+                <h2 style="text-align: center; color: var(--primary-color);">Rendelés leadása</h2>
+                <p style="text-align: center; margin-bottom: 20px;">Töltsd ki az adatokat a szállításhoz!</p>
+                
+                <form id="orderForm" novalidate>
+                    
+                    <div class="form-group">
+                        <label for="nev">Teljes név:</label>
+                        <input type="text" id="nev" name="nev" placeholder="Pl. Kiss János">
+                        <div class="error-message" id="error-nev">Kérlek add meg a neved!</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-mail cím:</label>
+                        <input type="email" id="email" name="email" placeholder="pelda@mail.com">
+                        <div class="error-message" id="error-email">Érvénytelen e-mail formátum!</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telefon">Telefonszám:</label>
+                        <input type="tel" id="telefon" name="telefon" placeholder="06301234567">
+                        <div class="error-message" id="error-telefon">A telefonszámnak legalább 10 karakternek kell lennie!</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fizetes">Fizetési mód:</label>
+                        <select id="fizetes" name="fizetes">
+                            <option value="">Válassz egyet...</option>
+                            <option value="kp">Készpénz</option>
+                            <option value="kartya">Bankkártya (futárnál)</option>
+                            <option value="szep">SZÉP Kártya</option>
+                        </select>
+                        <div class="error-message" id="error-fizetes">Válassz fizetési módot!</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pizzaTipus">Milyen pizzát kérsz?</label>
+                        <select id="pizzaTipus" name="pizzaTipus">
+                            <option value="">Válassz az étlapból...</option>
+                            <option value="margherita">Margherita</option>
+                            <option value="prosciutto">Pepperoni</option>
+                            <option value="funghi">Prosciutto</option>
+                            <option value="hawaii">Quattro Formaggi</option>
+                            <option value="diavola">Hawaii</option>
+                            <option value="ungarische">Húsimádó</option>
+                        </select>
+                        <div class="error-message" id="error-pizza">Kérlek válassz egy pizzát!</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="darab">Pizzák száma (db):</label>
+                        <input type="number" id="darab" name="darab" min="1" max="20" value="1">
+                    </div>
+
+                    <div class="form-group radio-group">
+                        <label>Átvétel módja:</label><br>
+                        <input type="radio" id="hazhoz" name="atvetel" value="hazhoz">
+                        <label for="hazhoz">Házhozszállítás</label>
+                        
+                        <input type="radio" id="elvitel" name="atvetel" value="elvitel">
+                        <label for="elvitel">Személyes átvétel</label>
+                        <div class="error-message" id="error-atvetel">Válassz átvételi módot!</div>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="aszf" name="aszf">
+                        <label for="aszf">Elfogadom az Adatkezelési tájékoztatót.</label>
+                        <div class="error-message" id="error-aszf">A rendeléshez el kell fogadnod a feltételeket!</div>
+                    </div>
+
+                    <button type="submit" class="btn" style="width: 100%;">Rendelés elküldése</button>
+                </form>
+            </div>
+
+        </div> </main>
+
+    <footer>
+        <p>&copy; 2025 Antica Napoli.</p>
+    </footer>
+
+    <script src="js/main.js"></script>       
+    <script src="js/validation.js"></script> 
+</body>
+</html>

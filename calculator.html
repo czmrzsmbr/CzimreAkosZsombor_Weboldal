@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antica Napoli - Tervező</title>
+
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+NO:wght@100..400&display=swap" rel="stylesheet">    
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <a href="index.html" class="logo">🍕 Antica Napoli</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Főoldal</a></li>
+                    <li><a href="menu.html">Étlap</a></li>
+                    <li><a href="order.html">Rendelés</a></li>
+                    <li><a href="calculator.html" class="active">Pizza Tervező</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="calc-bg">
+        <div class="container">
+            
+            <h1 style="text-align: center; margin-top: 2rem;">Tervezd meg álmaid pizzáját!</h1>
+            
+            <div class="calculator-grid">
+                
+                <div class="calc-panel">
+                    <h3>1. Válassz méretet</h3>
+                    <select id="size-selector">
+                        <option value="2500">Kicsi (32cm) - 2500 Ft</option>
+                        <option value="3200" selected>Normál (45cm) - 3200 Ft</option>
+                        <option value="4500">Családi (60cm) - 4500 Ft</option>
+                    </select>
+
+                    <h3 style="margin-top: 20px;">2. Extra feltétek (+300 Ft/db)</h3>
+                    <div id="toppings-container">
+                        <label class="topping-item">
+                            <input type="checkbox" value="Extra sajt" class="topping-checkbox"> Extra sajt 
+                        </label>
+                        <label class="topping-item">
+                            <input type="checkbox" value="Szalámi" class="topping-checkbox"> Szalámi 
+                        </label>
+                        <label class="topping-item">
+                            <input type="checkbox" value="Kukorica" class="topping-checkbox"> Kukorica 
+                        </label>
+                        <label class="topping-item">
+                            <input type="checkbox" value="Bacon" class="topping-checkbox"> Bacon 
+                        </label>
+                        <label class="topping-item">
+                            <input type="checkbox" value="Chili" class="topping-checkbox"> Chili 
+                        </label>
+                    </div>
+                </div>
+
+                <div class="calc-panel">
+                    <h3>Összesítés</h3>
+                    <p>Alap pizza: <span id="base-price-display">3200</span> Ft</p>
+                    <p>Kiválasztott extrák:</p>
+                    
+                    <ul id="selected-toppings-list" style="padding-left: 20px; color: #555;">
+                        <li>Nincs extra kiválasztva</li>
+                    </ul>
+
+                    <div class="price-display">
+                        Végösszeg: <span id="total-price">3200</span> Ft
+                    </div>
+                    
+                    <button class="btn" onclick="alert('Ez csak egy demó kalkulátor! A rendeléshez használd a menüt.')" style="width:100%; text-align:center;">Megterveztem!</button>
+                </div>
+
+            </div> </div> </main>
+
+    <footer>
+        <p>&copy; 2025 Antica Napoli.</p>
+    </footer>
+
+    <script src="js/main.js"></script>       
+    <script src="js/calculator.js"></script> 
+</body>
+</html>
